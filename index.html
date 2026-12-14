@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d7a5f">
+  <title>توك توك قليوب — اطلب مشوار</title>
+  <link rel="stylesheet" href="/assets/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230d7a5f'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23f5a524' font-family='sans-serif'%3E%F0%9F%9B%BA%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="app">
+    <!-- شاشة الدخول / التسجيل -->
+    <div id="auth-screen" class="auth-wrap hidden"></div>
+
+    <!-- التطبيق -->
+    <div id="main-screen" class="hidden" style="display:flex;flex-direction:column;flex:1;min-height:100vh">
+      <header class="topbar">
+        <div class="brand">
+          <div class="logo" data-icon="tuktuk" data-size="20" style="color:#3d2a00"></div>
+          <div>
+            <span id="brand-name">توك توك قليوب</span>
+            <small>مشاوير قليوب والضواحي</small>
+          </div>
+        </div>
+        <div class="chip-user">
+          <span class="dot"></span>
+          <span id="top-user">—</span>
+        </div>
+      </header>
+
+      <main style="flex:1">
+        <section class="view" id="view-home"></section>
+        <section class="view" id="view-ride"></section>
+        <section class="view" id="view-history"></section>
+        <section class="view" id="view-profile"></section>
+      </main>
+
+      <nav class="bottomnav">
+        <button data-nav="home" class="active"><span class="ico" data-icon="home" data-size="20"></span>الرئيسية</button>
+        <button data-nav="ride"><span class="ico" data-icon="tuktuk" data-size="20"></span>مشواري<span class="dotbadge hidden" id="nav-dot"></span></button>
+        <button data-nav="history"><span class="ico" data-icon="receipt" data-size="20"></span>السابقة</button>
+        <button data-nav="profile"><span class="ico" data-icon="user" data-size="20"></span>حسابي</button>
+      </nav>
+    </div>
+  </div>
+
+  <script src="/assets/ui.js"></script>
+  <script src="/assets/customer.js"></script>
+</body>
+</html>
