@@ -1,0 +1,15 @@
+{
+  "name": "tuktuk-qalyub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "تطبيق توك توك قليوب - طلب مشاوير مع تفاوض على السعر (عميل، كابتن، لوحة أدمن)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node -e \"require('fs').rmSync('data',{recursive:true,force:true});console.log('تم حذف قاعدة البيانات. شغّل السيرفر تاني عشان يتبني من جديد.')\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
